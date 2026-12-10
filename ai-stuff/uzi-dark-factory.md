@@ -228,7 +228,7 @@ The lead works the approved plan one **milestone** at a time, committing each as
 
 Nothing about a run is a black box. A per-agent activity feed shows what each role is doing right now, grouped by agent, so you can see the lead orchestrating while the coder implements one milestone and the reviewer and auditor check the last.
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/activity-light.png" alt="The run activity feed grouped by agent: lead, worker, reviewer, coder, and tester, each with its current step and milestone" style="max-width: 820px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/activity-dark.png" alt="The run activity feed grouped by agent: lead, worker, reviewer, coder, and tester, each with its current step and milestone" style="max-width: 820px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/activity-light.png" alt="The run activity feed grouped by agent (lead, worker, reviewer, coder, and tester) with each agent's recent activity" style="max-width: 820px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/activity-dark.png" alt="The run activity feed grouped by agent (lead, worker, reviewer, coder, and tester) with each agent's recent activity" style="max-width: 820px; width: 100%; height: auto;" />
 
 Expand any entry and it streams that agent's own transcript, its reasoning and each tool call, as it happens. You can also send a follow-up mid-run to steer it.
 
