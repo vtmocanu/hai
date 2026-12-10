@@ -40,7 +40,7 @@ Running the work off your own machine is also a **safety feature**. Unattended i
 uzi ships both a light and a dark theme, and every screenshot in this post matches your theme. Flip the light/dark toggle, or your browser's theme, and they switch with it.
 {{< /callout >}}
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/dashboard-light.png" alt="The uzi dashboard: active runs, workers online, recent runs, and usage" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/dashboard-dark.png" alt="The uzi dashboard: active runs, workers online, recent runs, and usage" style="max-width: 900px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/dashboard-light.png" alt="The uzi dashboard: decisions waiting on you, the issue pipeline from queued to PR open, active runs, and fleet capacity" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/dashboard-dark.png" alt="The uzi dashboard: decisions waiting on you, the issue pipeline from queued to PR open, active runs, and fleet capacity" style="max-width: 900px; width: 100%; height: auto;" />
 
 ## The pipeline
 
@@ -216,9 +216,9 @@ Work is not done just because an agent says so. The **lead** is the orchestrator
 
 An optional **run judge** is off by default; your instance admin enables it globally, then each user opts in (or the admin enforces it for everyone). Once on, every finished run gets a retrospective: it reads the whole run trace and produces a verdict plus concrete recommendations. It is advice, not a gate, and it never changes code. A **judge menu** collects those recommendations across runs, deduped and ranked by how often each one recurs, so you can triage a whole class of them at once. Like everything else, it runs on your own Anthropic token.
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/run-judge-light.png" alt="A finished run's judge review: an Ideal verdict, a retrospective with strengths, token and cost stats, and a triage panel (this run had nothing to change)" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/run-judge-dark.png" alt="A finished run's judge review: an Ideal verdict, a retrospective with strengths, token and cost stats, and a triage panel (this run had nothing to change)" style="max-width: 900px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/run-judge-light.png" alt="A finished run's judge review: a verdict, a structured retrospective, token and cost stats, and three recommendations to triage" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/run-judge-dark.png" alt="A finished run's judge review: a verdict, a structured retrospective, token and cost stats, and three recommendations to triage" style="max-width: 900px; width: 100%; height: auto;" />
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/run-plan-gate-light.png" alt="A run paused at the plan-approval gate, with the proposed plan in view" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/run-plan-gate-dark.png" alt="A run paused at the plan-approval gate, with the proposed plan in view" style="max-width: 900px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/run-plan-gate-light.png" alt="A run paused at the plan-approval gate: the agent picker, proposed milestones, run requirements, and the plan" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/run-plan-gate-dark.png" alt="A run paused at the plan-approval gate: the agent picker, proposed milestones, run requirements, and the plan" style="max-width: 900px; width: 100%; height: auto;" />
 
 The lead works the approved plan one **milestone** at a time, committing each as its own reviewed slice and ticking it off as it lands, so even a long run shows honest progress instead of a spinner.
 
@@ -228,7 +228,7 @@ The lead works the approved plan one **milestone** at a time, committing each as
 
 Nothing about a run is a black box. A per-agent activity feed shows what each role is doing right now, grouped by agent, so you can see the lead orchestrating while the coder implements one milestone and the reviewer and auditor check the last.
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/activity-light.png" alt="The run activity feed grouped by agent: worker, reviewer, lead, fact-checker, architect, coder, and auditor, each with its current step and milestone" style="max-width: 820px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/activity-dark.png" alt="The run activity feed grouped by agent: worker, reviewer, lead, fact-checker, architect, coder, and auditor, each with its current step and milestone" style="max-width: 820px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/activity-light.png" alt="The run activity feed grouped by agent: lead, worker, reviewer, coder, and tester, each with its current step and milestone" style="max-width: 820px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/activity-dark.png" alt="The run activity feed grouped by agent: lead, worker, reviewer, coder, and tester, each with its current step and milestone" style="max-width: 820px; width: 100%; height: auto;" />
 
 Expand any entry and it streams that agent's own transcript, its reasoning and each tool call, as it happens. You can also send a follow-up mid-run to steer it.
 
@@ -264,7 +264,7 @@ Every scheduled job falls back to a plain report when it has nothing worth landi
 
 It runs on a lighter, faster model than the heavy jobs, because brainstorming does not need the big hammer. And uzi runs it on itself, so a chunk of its own roadmap arrives as PRs I wake up to.
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/schedules-light.png" alt="The schedules page, showing the standing automations including feature bingo" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/schedules-dark.png" alt="The schedules page, showing the standing automations including feature bingo" style="max-width: 900px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/schedules-light.png" alt="The schedules page: the standing automations, including CI repair, on-deck, bug-triage and planned-work sweeps, and self-improvement" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/schedules-dark.png" alt="The schedules page: the standing automations, including CI repair, on-deck, bug-triage and planned-work sweeps, and self-improvement" style="max-width: 900px; width: 100%; height: auto;" />
 
 ## The fleet: workers
 
@@ -333,11 +333,11 @@ To watch the factory as a human, `uzi tui` opens a full-screen terminal dashboar
 
 **The floor.** Runs that need you at the plan gate, runs in flight, and account rate-limit meters.
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/tui-floor-light.png" alt="The uzi TUI floor view: runs that need you at the plan gate, runs in flight, and account rate-limit meters" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/tui-floor-dark.png" alt="The uzi TUI floor view: runs that need you at the plan gate, runs in flight, and account rate-limit meters" style="max-width: 900px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/tui-floor-light.png" alt="The uzi TUI floor view: runs that need you at the plan gate, runs in flight with account and cost, finished runs with judge verdicts, and account rate-limit meters" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/tui-floor-dark.png" alt="The uzi TUI floor view: runs that need you at the plan gate, runs in flight with account and cost, finished runs with judge verdicts, and account rate-limit meters" style="max-width: 900px; width: 100%; height: auto;" />
 
 **A run.** The crew, milestones, account rate-limit meters, and the live agent transcript.
 
-<img class="uzi-shot uzi-shot-light" src="/images/uzi/tui-transcript-light.png" alt="The uzi TUI run view: the crew, milestones, account rate-limit meters, and the live agent transcript" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/tui-transcript-dark.png" alt="The uzi TUI run view: the crew, milestones, account rate-limit meters, and the live agent transcript" style="max-width: 900px; width: 100%; height: auto;" />
+<img class="uzi-shot uzi-shot-light" src="/images/uzi/tui-transcript-light.png" alt="The uzi TUI run view: the crew with the lead's context meter, progress, milestones, spend, account rate-limit meters, and the live agent transcript" style="max-width: 900px; width: 100%; height: auto;" /><img class="uzi-shot uzi-shot-dark" src="/images/uzi/tui-transcript-dark.png" alt="The uzi TUI run view: the crew with the lead's context meter, progress, milestones, spend, account rate-limit meters, and the live agent transcript" style="max-width: 900px; width: 100%; height: auto;" />
 
 ## On your phone
 
