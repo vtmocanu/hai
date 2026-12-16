@@ -1,4 +1,4 @@
-# uzi: an AI dark factory
+# uzi: an AI software factory
 
 <img src="/images/uzi-hero.png" alt="A dark factory corridor: a white-backlit uzi sign reading 'Specs in. Pull requests out.', a white humanoid robot labelled 'Lead' overseeing the floor with a tablet, and a conveyor of robotic arms assembling glowing amber code crates past a night skyline" class="hero-image" style="max-width: 100%; width: 100%; height: auto;" />
 
@@ -9,7 +9,7 @@ Repo: [github.com/vtmocanu/uzi](https://github.com/vtmocanu/uzi) ← don't forge
 Questions, feedback, or just curious? [Join the uzi Slack community](https://join.slack.com/t/uzi-dark-factory/shared_invite/zt-4eppr0sf5-LTvGru83gPhpVGwFgllt8w).
 
 {{< callout type="info" >}}
-**TL;DR:** Most AI coding still keeps you in the loop, passing context, code, and errors back and forth by hand. uzi is an open-source "AI dark factory" that takes you out of it: connect a GitLab, GitHub, or Forgejo project, label an issue `uzi`, and it plans the change, waits for your approval, runs an implement-and-review loop, and opens a pull request, never touching `main`. It watches CI and opens a fix when a pipeline turns red, and ships a catalogue of standing schedules (bug triage, test improvement, docs hygiene, and a weekly "feature bingo" that pitches its own next feature). It runs on Claude, with experimental Codex support. You approve the plan and merge the PR; it does the rest.
+**TL;DR:** Most AI coding still keeps you in the loop, passing context, code, and errors back and forth by hand. uzi is an open-source AI ~~dark~~ software factory that takes you out of it: connect a GitLab, GitHub, or Forgejo project, label an issue `uzi`, and it plans the change, waits for your approval, runs an implement-and-review loop, and opens a pull request, never touching `main`. It watches CI and opens a fix when a pipeline turns red, and ships a catalogue of standing schedules (bug triage, test improvement, docs hygiene, and a weekly "feature bingo" that pitches its own next feature). It runs on Claude, with experimental Codex support. You approve the plan and merge the PR; it does the rest.
 {{< /callout >}}
 
 {{< tabs >}}
